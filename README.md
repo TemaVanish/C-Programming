@@ -1,4 +1,4 @@
-ривет, я Тёма
+Привет, я Тёма
 <img width="1080" height="719" alt="image" src="https://github.com/user-attachments/assets/a224dd25-cf6b-4dc1-a46c-354024f47ec5" />
 
 Лабораторные работы:
